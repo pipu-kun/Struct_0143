@@ -24,14 +24,16 @@ int main() {
     cout << "Isi data kedua: " << datamu[1] << endl;
     cout << "Isi data ketiga: " << datamu[2] << endl;
     cout << "Isi data keempat: " << datamu[3] << endl;
-    cout << "Isi data kelima: " << datamu[4] << endl;
+    cout << "Isi data kelima: " << datamu[4] << endl; 
 
+    cout << "Input Array dengan For Loop" << endl;
     for (int i = 0; i <= 4; i++) {
         cout << "Isi data ke-" << i + 1 << ": ";
         cin >> datamu[i];
         
     }
 
+    cout << "Output Array dengan For Loop" << endl;
     for (int i = 0; i <= 4; i++) {
         cout << "Isi data ke-" << i + 1 << ": " << datamu[i] << endl;
     }
