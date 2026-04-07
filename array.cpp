@@ -9,7 +9,8 @@ int main() {
     dataku[1] = 200;
     cout << "Isi data kedua setelah diubah: " << dataku[1] << endl;
 
-    cout << "isi data pertama: " << datamu[0] << endl;
+    cout <<"------- INPUT DATA -------" << endl;
+    cout << "isi data pertama: ";
     cin >> datamu[0];
     cout << "isi data kedua: " ;
     cin >> datamu[1];
@@ -19,7 +20,9 @@ int main() {
     cin >> datamu[3];
     cout << "isi data kelima: " ;
     cin >> datamu[4];
-
+    cout << endl;
+    
+    cout << "------- OUTPUT DATA -------" << endl;
     cout << "Isi data pertama: " << datamu[0] << endl;
     cout << "Isi data kedua: " << datamu[1] << endl;
     cout << "Isi data ketiga: " << datamu[2] << endl;
@@ -30,6 +33,7 @@ int main() {
     for (int i = 0; i <= 4; i++) {
         cout << "Isi data ke-" << i + 1 << ": ";
         cin >> datamu[i];
+        cout << endl;
         
     }
 
