@@ -7,4 +7,5 @@ int main() {
 
     cout << "Isi data kedua: " << dataku[1] << endl;
     dataku[1] = 25;
+    cout << "Isi data kedua setelah diubah: " << dataku[1] << endl;
 }
