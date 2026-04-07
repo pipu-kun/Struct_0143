@@ -6,6 +6,18 @@ int main() {
     int datamu[5];
 
     cout << "Isi data kedua: " << dataku[1] << endl;
-    dataku[1] = 25;
+    dataku[1] = 200;
     cout << "Isi data kedua setelah diubah: " << dataku[1] << endl;
+
+    cout << "isi data pertama: " << datamu[0] << endl;
+    cin >> datamu[0];
+    cout << "isi data kedua: " ;
+    cin >> datamu[1];
+    cout << "isi data ketiga: " ;
+    cin >> datamu[2];
+    cout << "isi data keempat: " ;
+    cin >> datamu[3];
+    cout << "isi data kelima: " ;
+    cin >> datamu[4];
+
 }
