@@ -17,4 +17,9 @@ int main() {
     cout << "Isi data umur: ";
     cin >> mhs.umur;
     cout << endl;
+
+    cout << "data tampil" << endl;
+    cout << "Nama: " << mhs.nama << endl;
+    cout << "Alamat: " << mhs.alamat << endl;
+    cout << "Umur: " << mhs.umur << endl;
 }
