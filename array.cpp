@@ -26,4 +26,9 @@ int main() {
     cout << "Isi data keempat: " << datamu[3] << endl;
     cout << "Isi data kelima: " << datamu[4] << endl;
 
+    for (int i = 0; i <= 4; i++) {
+        cout << "Isi data ke-" << i + 1 << ": ";
+        cin >> datamu[i];
+        
+    }
 }
